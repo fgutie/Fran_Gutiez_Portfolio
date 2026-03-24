@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio de Fran Gutiez Bueno, desarrollador web fullstack con experiencia en Vue.js, Django, PHP y sistemas Linux.">
+  <meta name="keywords" content="desarrollador web, Vue.js, Django, PHP, Python, fullstack, Barcelona">
+  <meta name="author" content="Fran Gutiez Bueno">
+  <title>Fran Gutiez - Portafolio</title>
+
+  <!-- CSS principal que agrupa el resto -->
+  <link rel="stylesheet" href="./css/styles.css">
+  <!-- Framework responsive con Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="header" role="banner">
+    <div class="header__container container">
+      <div class="header__top">
+        <div>
+          <h1 class="header__title">Fran Gutiez Bueno</h1>
+          <p class="header__subtitle">
+            Desarrollador Web Fullstack · Técnico en Sistemas Microinformáticos y Redes
+          </p>
+        </div>
+
+        <!-- Navegación principal -->
+        <nav class="header__nav" aria-label="Navegación principal">
+          <ul class="nav__list">
+            <li><a href="#intro" class="nav__link">Inicio</a></li>
+            <li><a href="#experiencia" class="nav__link">Formación</a></li>
+            <li><a href="#proyectos" class="nav__link">Proyectos</a></li>
+            <li><a href="#multimedia" class="nav__link">Presentación</a></li>
+            <li><a href="#contacto" class="nav__link">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero__content container">
+      <div class="hero__text">
+        <h2>Soy Fran Gutiez, desarrollador web fullstack</h2>
+        <p>Especializado en <strong>JavaScript, Vue.js, Python, Django, PHP</strong> y despliegue en Linux.</p>
+        <p>Transformo ideas en aplicaciones modernas y eficientes para empresas y startups.</p>
+        <a href="#proyectos" class="btn btn-primary hero__cta">Ver mis proyectos</a>
+      </div>
+
+      <div class="hero__image">
+        <img src="./images/fotofranIA.png" alt="Foto " class="responsive-img hero__photo">
+      </div>
+    </div>
+  </section>
+
+  <!-- main -->
+  <main id="main" class="main">
+    <!-- seccion-info -->
+    <section id="intro" class="section container">
+      <header class="section__header">
+        <h2 class="section__title">Sobre mí</h2>
+      </header>
+
+      <div class="about__grid">
+        <div>
+          <p>
+            Hola, me llamo Fran Gutiez, tengo 20 años y actualmente vivo en Olesa de Montserrat, Cataluña.
+          </p>
+          <p>
+            He finalizado el <strong>Grado Superior en Desarrollo de Aplicaciones Web (DAW)</strong> y soy Técnico en Sistemas Microinformáticos y Redes, lo que me ha dado una base sólida tanto en desarrollo de software como en administración de sistemas.
+          </p>
+          <p>
+            Busco incorporarme a un equipo de desarrollo donde pueda aportar mis conocimientos en frontend, backend y sistemas, mientras sigo creciendo profesionalmente en el sector tecnológico.
+          </p>
+        </div>
+
+        <div>
+          <h3>Perfil profesional</h3>
+          <p>
+            Desarrollo interfaces modernas con <strong>HTML, CSS, JavaScript y Vue.js</strong> en frontend, y APIs robustas con <strong>PHP, Python y Django</strong> en backend. Domino bases de datos relacionales y noSQL, junto con Git/GitHub para control de versiones.
+          </p>
+          <p>
+            Me considero responsable, organizado y con gran capacidad de aprendizaje. Disfruto trabajar en equipo y resolver problemas técnicos complejos.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- experiencia y formacion -->
+    <section id="experiencia" class="section section--alt">
+      <div class="container">
+        <header class="section__header">
+          <h2 class="section__title">Formación y experiencia técnica</h2>
+        </header>
+
+        <div class="experience__grid">
+          <!-- columna izquierda -->
+          <article>
+            <h3>Educación</h3>
+            <ul class="list-unstyled">
+              <li>
+                <strong>Grado Superior DAW</strong><br>
+                Institut Daniel Blanxart i Pedrals
+              </li>
+              <li>
+                <strong>Grado Medio SMIX</strong><br>
+                Institut Daniel Blanxart i Pedrals
+              </li>
+            </ul>
+
+            <!-- Experiencia profesional -->
+            <h3 class="mt-experience">Experiencia profesional</h3>
+            <p>
+              <strong>Prácticas Técnico en Sistemas Microinformáticos y Redes</strong><br>
+              Institut Ernest Lluch (Abrera)
+            </p>
+            <ul class="list-unstyled">
+              <li>Soporte técnico a profesores y alumnos</li>
+              <li>Resolución de incidencias técnicas</li>
+              <li>Mantenimiento de equipos informáticos</li>
+              <li>Actualización de hardware y software</li>
+            </ul>
+          </article>
+
+          <!-- columna derecha habilidades -->
+          <article class="skills-column">
+            <h3>Habilidades técnicas</h3>
+            <div class="skills-grid">
+              <div class="skill-group">
+                <h4>Frontend</h4>
+                <span class="skill-tag">HTML</span>
+                <span class="skill-tag">CSS</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">Vue.js</span>
+                <span class="skill-tag">Bootstrap</span>
+              </div>
+              <div class="skill-group">
+                <h4>Backend</h4>
+                <span class="skill-tag">PHP</span>
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">Django</span>
+              </div>
+              <div class="skill-group">
+                <h4>Sistemas</h4>
+                <span class="skill-tag">Linux</span>
+                <span class="skill-tag">Git</span>
+                <span class="skill-tag">GitHub</span>
+                <span class="skill-tag">MySQL</span>
+              </div>
+            </div>
+            <img src="./images/logos.png" alt="Tecnologías principales que utilizo" class="responsive-img mt-3">
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- proyectos -->
+    <section id="proyectos" class="section container">
+      <header class="section__header">
+        <h2 class="section__title">Proyectos</h2>
+        <p class="section__subtitle">
+          Algunos de los proyectos realizados durante mi formación en desarrollo web.
+        </p>
+      </header>
+
+      <div class="main__cards">
+        <article class="card">
+          <img src="./images/Projecto1.jpg" class="card__image" alt="Captura de FilmBox - aplicación web de películas">
+          <div class="card__body">
+            <h3 class="card__title">FilmBox</h3>
+            <p>Aplicación completa para amantes del cine. Registro, calificación y reseñas de películas.</p>
+          </div>
+          <div class="card__footer">
+            <a href="https://github.com/fgutie/filmbox" target="_blank" class="btn btn-outline-primary" rel="noopener">Código</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="./images/Projecto2.jpg" class="card__image" alt="Captura de diseño web responsive">
+          <div class="card__body">
+            <h3 class="card__title">Djancook</h3>
+            <p>Pagina web para la gestión de recetas de cocina.</p>
+          </div>
+          <div class="card__footer">
+            <a href="https://github.com/druedada/projecte_cuina" target="_blank" class="btn btn-outline-primary" rel="noopener">Código</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="./images/Projecto3.jpg" class="card__image" alt="Captura de integración de sistemas">
+          <div class="card__body">
+            <h3 class="card__title">Your English Course</h3>
+            <p>Pagina web para la enseñanza del inglés.</p>
+          </div>
+          <div class="card__footer">
+            <a href="https://github.com/kyufle/yourenglishcourse" target="_blank" class="btn btn-outline-primary" rel="noopener">Código</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- multimedia -->
+    <section id="multimedia" class="section section--alt">
+      <div class="container">
+        <header class="section__header">
+          <h2 class="section__title">Presentación</h2>
+          <p class="section__subtitle">
+            Vídeo donde explico mi perfil profesional y mis objetivos dentro del desarrollo web.
+          </p>
+        </header>
+
+        <div class="video-container">
+          <iframe
+            src="https://www.youtube.com/embed/jABAmYl3hFs"
+            title="Presentación profesional de Fran Gutiez - Desarrollador Web"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- contacto -->
+    <section id="contacto" class="section container">
+      <header class="section__header">
+        <h2 class="section__title">Contacto</h2>
+        <p class="section__subtitle">
+          ¿Interesado en colaborar? Escríbeme y empezamos a trabajar juntos.
+        </p>
+      </header>
+
+      <div class="contact__grid">
+        <div>
+          <p><strong> Email:</strong> <a href="mailto:frangutiezb4@gmail.com">frangutiezb4@gmail.com</a></p>
+          <p><strong> Teléfono:</strong> <a href="tel:+34672273131">+34 672 27 31 31</a></p>
+        </div>
+
+        <div>
+          <p>
+            <strong>LinkedIn:</strong>
+            <a href="https://www.linkedin.com/in/francisco-gutiez-bueno-bb56a4282/" target="_blank" rel="noopener">
+              Ver perfil
+            </a>
+          </p>
+          <p>
+            <strong>GitHub:</strong>
+            <a href="https://github.com/fgutie" target="_blank" rel="noopener">
+              github.com/fgutie
+            </a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- footer -->
+  <footer class="footer">
+    <p>© 2026 · Fran Gutiez Bueno · Desarrollador Web Fullstack</p>
+  </footer>
+
+  <!-- JS para event handlers -->
+  <script src="./js/main.js"></script>
+</body>
+</html>

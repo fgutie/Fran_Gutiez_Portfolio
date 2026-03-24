@@ -1,0 +1,17 @@
+
+/* Este archivo enlaza todos los CSS separados */
+
+/* Reset */
+@import url('reset.css');
+
+/* Colores */
+@import url('colours.css');
+
+/* Fonts */
+@import url('fonts.css');
+
+/* Texturas / fondo */
+@import url('textures.css');
+
+/* Layout: header, main, footer, botones */
+@import url('layout.css');

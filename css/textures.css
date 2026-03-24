@@ -1,0 +1,20 @@
+body {
+    background-color: var(--fondo-oscuro);
+    background-repeat: repeat;
+    background-size: auto;
+    color: var(--texto-claro);
+}
+
+.skill-tag {
+  display: inline-block !important;
+  color: #1a1a1a !important;
+  background: linear-gradient(135deg, #2EC4B6, #93D5CC);
+  padding: 0.4rem 0.8rem !important;
+  border-radius: 20px;
+  font-size: 0.85rem !important;
+  font-weight: 600;
+  margin: 0.2rem !important;
+  border: 1px solid #2EC4B6;
+  white-space: nowrap; 
+  line-height: 1.2;
+}
