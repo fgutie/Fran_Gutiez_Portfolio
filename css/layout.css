@@ -93,7 +93,19 @@ body {
 .hero__image img {
     border-radius: 25px;
     box-shadow: 0 25px 50px rgba(0,0,0,0.4);
+    width: 100%;
+    height: auto;
+    max-height: 520px;     /* 520 px de altura máxima */
 }
+
+
+.hero__image {
+    max-width: 460px;      /* 460 px de ancho máximo */
+    margin: 0 auto;        /* centrado */
+}
+
+
+
 
 /* SECCIONES */
 .section {
